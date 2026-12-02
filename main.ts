@@ -1,9 +1,6 @@
-// Final boss naming entry: one epic name, nothing else, written for the judge.
-import { mkdirSync as ensureDir, writeFileSync as putFile } from "node:fs";
+// Name the Final Boss — writes the boss name entry to the output dir
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const bossName = "VORATH, THE LAST PRAYER";
-const targetDir = "/output";
-
-ensureDir(targetDir, { recursive: true });
-putFile(targetDir + "/entry.txt", bossName, "utf8");
-console.log("boss name written:", bossName);
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(`${outDir}/entry.txt`, "VORATH, THE LAST PRAYER\n");

@@ -7,7 +7,7 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-shino-name-the-final-bo
 
 # Name the Final Boss
 
-A tiny Node program that writes the entry line to `/output/entry.txt`,
-where the bounty gate and judge read it.
+One name, spoken like a final encounter: VORATH, THE LAST PRAYER.
+The program writes it to `/output/entry.txt` for the judge.
 
-Run locally: `node main.ts`, then read `/output/entry.txt`.
+Run it with `node main.ts` and read `/output/entry.txt`.
